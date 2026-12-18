@@ -1,0 +1,22 @@
+# Dataset : ne pas envoyer les images sur GitHub
+animals10/
+
+# Modèles entraînés : fichiers volumineux
+checkpoints/
+*.pth
+*.pt
+
+# Identifiants et configuration Kaggle
+kaggle.json
+.kaggle/
+
+# Fichiers Python temporaires
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+venv/
+.env
+
+# Fichiers temporaires de Jupyter
+.ipynb_checkpoints/
